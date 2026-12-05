@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>在线工具 · 常用排障与安全自查入口 | 苏州草莓计划网络有限公司</title>
+<meta name="description" content="常用网络与安全工具集中收录：远程协助、测速、SSL 检测、端口检测、Whois、子网计算、漏洞库查询等，点击卡片即可打开。">
+<meta name="theme-color" content="#f1f3f7">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%234f6ef7'/%3E%3Cpath d='M12 7.8c3.1 0 5.3 2.1 5.3 4.6 0 3.1-2.9 6.1-5.3 7.8-2.4-1.7-5.3-4.7-5.3-7.8 0-2.5 2.2-4.6 5.3-4.6Z' fill='white'/%3E%3Cpath d='M9.2 6.4 12 4.9l2.8 1.5' stroke='white' stroke-width='1.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/promo.css">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem("caomei-theme");
+    if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    document.documentElement.setAttribute("data-theme", t);
+  } catch (e) {}
+})();
+</script>
+</head>
+
+<body data-page="tools">
+
+<header id="site-header" class="appbar"></header>
+
+<main>
+  <div class="wrap">
+    <div class="page-head">
+      <nav class="crumbs" aria-label="面包屑">
+        <a href="index.html">首页</a>
+        <span data-icon="chevron" data-icon-size="12"></span>
+        <span>在线工具</span>
+      </nav>
+      <h1>在线工具</h1>
+      <p class="lead">
+        常用页面与链接集中收录，点击卡片即可打开。
+        遇到问题先用这里的工具自查一遍，往往能省下一次上门——判断不准的，随时找我们。
+      </p>
+    </div>
+
+    <div class="toolbar-line">
+      <div class="chips" id="tool-cats"></div>
+    </div>
+
+    <!-- 瀑布流容器，由 tools.js 从 site-config.js 渲染 -->
+    <div class="masonry" id="tool-grid" style="padding-bottom:24px"></div>
+
+    <!-- 广告位：与首页、信息中心共用 assets/config/site-config.js 的 promo，由 assets/js/promo.js 渲染 -->
+    <div class="promo-slot" data-promo data-reveal></div>
+  </div>
+</main>
+
+<footer id="site-footer" class="footer"></footer>
+
+<script src="assets/config/site-config.js"></script>
+<script src="assets/js/posts-data.js"></script>
+<script src="assets/js/site.js" data-site-base="" defer></script>
+<script src="assets/js/promo.js" data-site-base="" defer></script>
+<script src="assets/js/tools.js" defer></script>
+</body>
+</html>

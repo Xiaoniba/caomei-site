@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>苏州草莓计划网络有限公司 · 网络与信息安全 / 网络搭建运维 / 服务器设备</title>
+<meta name="description" content="苏州草莓计划网络有限公司，面向苏州及长三角企业提供网络与信息安全、网络搭建与运维、服务器与设备销售、IT 外包与系统集成服务。免费上门勘查，2 小时响应。">
+<meta name="theme-color" content="#f1f3f7">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%234f6ef7'/%3E%3Cpath d='M12 7.8c3.1 0 5.3 2.1 5.3 4.6 0 3.1-2.9 6.1-5.3 7.8-2.4-1.7-5.3-4.7-5.3-7.8 0-2.5 2.2-4.6 5.3-4.6Z' fill='white'/%3E%3Cpath d='M9.2 6.4 12 4.9l2.8 1.5' stroke='white' stroke-width='1.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/promo.css">
+<script>
+/* 先于渲染决定深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("caomei-theme");
+    if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    document.documentElement.setAttribute("data-theme", t);
+  } catch (e) {}
+})();
+</script>
+</head>
+
+<body data-page="home">
+
+<!-- 头部：由 assets/js/site.js 渲染 -->
+<header id="site-header" class="appbar"></header>
+
+<main>
+
+  <!-- ==================== Hero ==================== -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">苏州 · 网络与信息安全服务商</span>
+          <h1>让企业的网络<span class="hl">跑得快</span><br>也守得住</h1>
+          <p class="hero-lead">
+            从一根网线、一台服务器，到整套安全体系。综合布线、路由交换、防火墙策略、终端与数据安全——
+            同一个团队、一份合同，把「网络能用」和「数据安全」两件事一起解决。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">
+              <span data-icon="mail" data-icon-size="16"></span>预约方案沟通
+            </a>
+            <a class="btn btn-outline" href="tools.html">
+              <span data-icon="tools" data-icon-size="16"></span>查看在线工具
+            </a>
+          </div>
+          <div class="hero-trust">
+            <span><span data-icon="check" data-icon-size="14"></span>免费上门勘查</span>
+            <span><span data-icon="check" data-icon-size="14"></span>工作日 2 小时响应</span>
+            <span><span data-icon="check" data-icon-size="14"></span>原厂渠道供货</span>
+            <span><span data-icon="check" data-icon-size="14"></span>交付后 30 天陪跑</span>
+          </div>
+        </div>
+
+        <!-- 右侧示意图：用纯 SVG + CSS 变量画，跟随深浅色 -->
+        <div class="hero-card" data-reveal>
+          <div class="hero-card-in">
+            <div class="hc-head">
+              <span class="live"></span>服务状态 · 全部正常
+              <span class="hc-id">SZ-CAOMEI</span>
+            </div>
+            <div class="hc-metrics">
+              <div class="hc-metric"><b>120<em>+</em></b><span>在服务单位</span></div>
+              <div class="hc-metric"><b>3,800<em>+</em></b><span>纳管终端</span></div>
+              <div class="hc-metric"><b>15<em>min</em></b><span>平均远程接入</span></div>
+              <div class="hc-metric"><b>0</b><span>年度重大安全事故</span></div>
+            </div>
+            <div class="hc-topo">
+              <svg viewBox="0 0 292 96" role="img" aria-label="网络架构示意：互联网经防火墙与核心交换，分别接入服务器区与办公终端">
+                <defs>
+                  <style>
+                    .tn { fill: var(--surface-2); stroke: var(--border); }
+                    .tn-p { fill: var(--primary-soft); stroke: var(--primary-line); }
+                    .tl { stroke: color-mix(in srgb, var(--text-muted) 50%, transparent); stroke-width: 1.2; stroke-dasharray: 3 3; fill: none; }
+                    .tt { fill: var(--text-soft); font-size: 10px; font-family: var(--font); }
+                    .tt-s { fill: var(--text-muted); font-size: 7.5px; font-family: var(--font); }
+                  </style>
+                </defs>
+
+                <path class="tl" d="M62 22h24M152 22h24"/>
+                <path class="tl" d="M212 38v8h-61v12M212 46h33v12"/>
+
+                <rect class="tn" x="0" y="6" width="62" height="32" rx="8"/>
+                <text class="tt" x="31" y="26" text-anchor="middle">互联网</text>
+
+                <rect class="tn-p" x="86" y="6" width="66" height="32" rx="8"/>
+                <text class="tt" x="119" y="20" text-anchor="middle">防火墙</text>
+                <text class="tt-s" x="119" y="31" text-anchor="middle">策略 · 审计</text>
+
+                <rect class="tn" x="176" y="6" width="72" height="32" rx="8"/>
+                <text class="tt" x="212" y="20" text-anchor="middle">核心交换</text>
+                <text class="tt-s" x="212" y="31" text-anchor="middle">VLAN · 冗余</text>
+
+                <rect class="tn" x="110" y="58" width="82" height="32" rx="8"/>
+                <text class="tt" x="151" y="78" text-anchor="middle">服务器区</text>
+
+                <rect class="tn" x="204" y="58" width="82" height="32" rx="8"/>
+                <text class="tt" x="245" y="78" text-anchor="middle">办公终端</text>
+              </svg>
+            </div>
+            <div class="hc-legend">
+              <span><i style="background:var(--primary)"></i>安全边界</span>
+              <span><i style="background:var(--border-2)"></i>链路与接入</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 业务服务 ==================== -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">业务范围</span>
+        <h2 class="section-title">四块业务，一套交付</h2>
+        <p class="section-lead">
+          网络和安全本来就不该分开谈。我们把建设、防护、供货、运维放在一条线上，
+          谁做的方案谁负责落地，出了问题不用在几家供应商之间来回解释。
+        </p>
+      </div>
+
+      <div class="svc-grid">
+
+        <article class="svc" data-reveal>
+          <div class="svc-top">
+            <span class="svc-icon" data-icon="shield" data-icon-size="22"></span>
+            <div>
+              <h3>网络和信息安全</h3>
+              <span class="svc-en">Security</span>
+            </div>
+          </div>
+          <p class="svc-desc">
+            从边界到终端：防火墙、上网行为管理、杀毒与终端管控、数据防泄密按需组合。
+            先把该挡的挡住、该管的管住，再谈合规和测评。
+          </p>
+          <ul>
+            <li><span data-icon="check" data-icon-size="14"></span><span>防火墙 / 上网行为管理 选型、部署与策略梳理</span></li>
+            <li><span data-icon="check" data-icon-size="14"></span><span>杀毒软件、终端管控（火绒、腾讯 iOA）统一部署</span></li>
+            <li><span data-icon="check" data-icon-size="14"></span><span>数据防泄密、终端准入与行为审计（绿盾）</span></li>
+            <li><span data-icon="check" data-icon-size="14"></span><span>等保差距分析与整改、漏洞扫描、安全巡检与应急</span></li>
+          </ul>
+          <div class="svc-link"><a class="link-arrow" href="#contact">预约安全评估 <span data-icon="arrow" data-icon-size="14"></span></a></div>
+        </article>
+
+        <article class="svc" data-reveal data-reveal-delay="60">
+          <div class="svc-top">
+            <span class="svc-icon" data-icon="network" data-icon-size="22"></span>
+            <div>
+              <h3>网络搭建与维护</h3>
+              <span class="svc-en">Network</span>
+            </div>
+          </div>
+          <p class="svc-desc">
+            新办公室、厂房、门店从零交付；已有网络做优化和长期托管。线怎么走、AP 装哪里、VLAN 怎么划，
+            开工前就画清楚。
+          </p>
+          <ul>
+            <li><span data-icon="check" data-icon-size="14"></span><span>综合布线、弱电改造与机房整理</span></li>
+            <li><span data-icon="check" data-icon-size="14"></span><span>有线无线一体化、漫游与访客隔离</span></li>
+            <li><span data-icon="check" data-icon-size="14"></span><span>路由交换、VLAN 划分、专线与 SD-WAN</span></li>
+            <li><span data-icon="check" data-icon-size="14"></span><span>7×24 监控告警与定期巡检报告</span></li>
+          </ul>
+          <div class="svc-link"><a class="link-arrow" href="#contact">聊聊网络改造 <span data-icon="arrow" data-icon-size="14"></span></a></div>
+        </article>
+
+        <article class="svc" data-reveal>
+          <div class="svc-top">
+            <span class="svc-icon" data-icon="server" data-icon-size="22"></span>
+            <div>
+              <h3>服务器与设备销售</h3>
+              <span class="svc-en">Hardware</span>
+            </div>
+          </div>
+          <p class="svc-desc">
+            服务器、存储、交换机、防火墙、无线 AP、UPS 按实际负载选型，原厂渠道供货，
+            含上架、系统安装、调试与数据迁移；杀毒、终端管控、防泄密等软件授权一并开出。
+          </p>
+          <ul>
+            <li><span data-icon="check" data-icon-size="14"></span><span>服务器 / 存储 / 超融合 选型与报价</span></li>
+            <li><span data-icon="check" data-icon-size="14"></span><span>交换机、防火墙、AP、UPS 与机柜</span></li>
+            <li><span data-icon="check" data-icon-size="14"></span><span>原厂质保、备机与延保服务</span></li>
+            <li><span data-icon="check" data-icon-size="14"></span><span>上架布线、系统部署、数据迁移</span></li>
+          </ul>
+          <div class="svc-link"><a class="link-arrow" href="#contact">索取设备报价 <span data-icon="arrow" data-icon-size="14"></span></a></div>
+        </article>
+
+        <article class="svc" data-reveal data-reveal-delay="60">
+          <div class="svc-top">
+            <span class="svc-icon" data-icon="layers" data-icon-size="22"></span>
+            <div>
+              <h3>IT 外包与系统集成</h3>
+              <span class="svc-en">Outsourcing</span>
+            </div>
+          </div>
+          <p class="svc-desc">
+            没有专职 IT 的中小企业，可以把桌面运维、账号权限、设备台账整体交出来，
+            按人天或包年结算，比自己养一个团队更划算。
+          </p>
+          <ul>
+            <li><span data-icon="check" data-icon-size="14"></span><span>桌面、打印机、办公设备日常运维</span></li>
+            <li><span data-icon="check" data-icon-size="14"></span><span>域名、邮箱、网站与 SSL 证书管理</span></li>
+            <li><span data-icon="check" data-icon-size="14"></span><span>资产台账、账号权限与离职交接</span></li>
+            <li><span data-icon="check" data-icon-size="14"></span><span>监控、门禁、会议室等弱电集成</span></li>
+          </ul>
+          <div class="svc-link"><a class="link-arrow" href="#contact">了解外包方案 <span data-icon="arrow" data-icon-size="14"></span></a></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 品牌 ==================== -->
+  <section class="section section--surface section--tight">
+    <div class="wrap">
+      <div class="section-head" data-reveal style="margin-bottom:22px">
+        <h2 class="section-title" style="font-size:20px">常供品牌与产品线</h2>
+        <p class="section-lead" style="font-size:14px;margin-top:8px">
+          原厂渠道或授权代理供货，可按客户既有品牌延续，避免混用带来的兼容与维保问题。
+        </p>
+      </div>
+      <div class="brands" data-reveal>
+        <span class="brand-chip">华为 Huawei</span>
+        <span class="brand-chip">H3C 新华三</span>
+        <span class="brand-chip">Ruijie 锐捷</span>
+        <span class="brand-chip">深信服 Sangfor</span>
+        <span class="brand-chip">腾讯 Tencent</span>
+        <span class="brand-chip">火绒 Huorong</span>
+        <span class="brand-chip">天锐绿盾</span>
+        <span class="brand-chip">Dell 戴尔</span>
+        <span class="brand-chip">Lenovo 联想</span>
+        <span class="brand-chip">HPE</span>
+        <span class="brand-chip">Synology 群晖</span>
+        <span class="brand-chip">TP-Link 商用</span>
+        <span class="brand-chip">APC / 山特 UPS</span>
+        <span class="brand-chip">海康威视</span>
+        <span class="brand-chip">Ubiquiti</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 数据 ==================== -->
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="stats" data-reveal>
+        <div class="stat"><b>120<em>+</em></b><span>在服务企业与商户</span></div>
+        <div class="stat"><b>3,800<em>+</em></b><span>纳管终端与网络设备</span></div>
+        <div class="stat"><b>2<em>小时</em></b><span>工作日故障响应</span></div>
+        <div class="stat"><b>7×24</b><span>应急支持通道</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 最新资讯 ==================== -->
+  <section class="section section--surface" id="news">
+    <div class="wrap">
+      <div class="section-head" data-reveal style="display:flex;align-items:flex-end;justify-content:space-between;max-width:none;gap:20px;flex-wrap:wrap">
+        <div>
+          <span class="eyebrow">信息中心</span>
+          <h2 class="section-title">一线踩坑记录</h2>
+          <p class="section-lead">防火墙、终端安全、无线与服务器，写成能被照着做的笔记。</p>
+        </div>
+        <a class="btn btn-outline btn-sm" href="info.html">全部文章 <span data-icon="arrow" data-icon-size="14"></span></a>
+      </div>
+      <!-- 由 posts.js 从 posts-data.js 渲染 -->
+      <div class="post-cards" id="home-posts" data-limit="3" data-post-dir="info/"></div>
+    </div>
+  </section>
+
+  <!-- ==================== 联系 ==================== -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <!-- 广告位：内容来自 assets/config/site-config.js 的 promo，由 assets/js/promo.js 渲染 -->
+      <div data-promo data-reveal></div>
+    </div>
+  </section>
+
+</main>
+
+<!-- 底部：由 assets/js/site.js 渲染 -->
+<footer id="site-footer" class="footer"></footer>
+
+<script src="assets/config/site-config.js"></script>
+<script src="assets/js/posts-data.js"></script>
+<script src="assets/js/site.js" data-site-base="" defer></script>
+<script src="assets/js/promo.js" data-site-base="" defer></script>
+<script src="assets/js/posts.js" defer></script>
+</body>
+</html>

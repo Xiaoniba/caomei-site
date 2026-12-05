@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>信息中心 · 网络与安全技术笔记 | 苏州草莓计划网络有限公司</title>
+<meta name="description" content="防火墙选型、终端安全、数据防泄密、无线排障、服务器选型等技术笔记与公司动态，来自苏州草莓计划网络有限公司一线运维经验。">
+<meta name="theme-color" content="#f1f3f7">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%234f6ef7'/%3E%3Cpath d='M12 7.8c3.1 0 5.3 2.1 5.3 4.6 0 3.1-2.9 6.1-5.3 7.8-2.4-1.7-5.3-4.7-5.3-7.8 0-2.5 2.2-4.6 5.3-4.6Z' fill='white'/%3E%3Cpath d='M9.2 6.4 12 4.9l2.8 1.5' stroke='white' stroke-width='1.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/promo.css">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem("caomei-theme");
+    if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    document.documentElement.setAttribute("data-theme", t);
+  } catch (e) {}
+})();
+</script>
+</head>
+
+<body data-page="info">
+
+<header id="site-header" class="appbar"></header>
+
+<main>
+  <div class="wrap">
+    <div class="page-head">
+      <nav class="crumbs" aria-label="面包屑">
+        <a href="index.html">首页</a>
+        <span data-icon="chevron" data-icon-size="12"></span>
+        <span>信息中心</span>
+      </nav>
+      <h1>信息中心</h1>
+      <p class="lead">
+        防火墙怎么选、终端为什么管不住、图纸和客户资料怎么防外流——这些是我们在客户现场真实踩过的坑，
+        写成能被照着做的笔记。技术问题欢迎直接在文末找我们。
+      </p>
+    </div>
+
+    <div class="toolbar-line">
+      <div class="chips" id="cat-filter"></div>
+    </div>
+
+    <div class="info-layout">
+      <div>
+        <div class="post-list" id="post-list" data-post-dir="info/"></div>
+      </div>
+
+      <aside>
+        <div class="side-card">
+          <h4>分类</h4>
+          <div class="side-nav" id="side-cats"></div>
+        </div>
+        <!-- 「遇到具体问题？」侧栏卡暂时不展示，需要时把下面整段注释解开即可
+        <div class="side-card">
+          <h4>遇到具体问题？</h4>
+          <p style="font-size:13.5px;color:var(--text-muted);line-height:1.75;margin-bottom:14px">
+            文章只是通用思路，现场情况往往更复杂。把现象发给我们，工作日 2 小时内回复。
+          </p>
+          <div style="display:grid;gap:8px">
+            <a class="btn btn-tonal btn-sm" href="#" data-contact-href="phone"><span data-icon="phone" data-icon-size="14"></span><span data-contact="phone"></span></a>
+            <a class="btn btn-outline btn-sm" href="#" data-contact-href="email"><span data-icon="mail" data-icon-size="14"></span>发送邮件</a>
+          </div>
+        </div>
+        -->
+      </aside>
+    </div>
+
+    <!-- 广告位：与首页、在线工具共用 assets/config/site-config.js 的 promo，由 assets/js/promo.js 渲染 -->
+    <div class="promo-slot" data-promo data-reveal></div>
+  </div>
+</main>
+
+<footer id="site-footer" class="footer"></footer>
+
+<script src="assets/config/site-config.js"></script>
+<script src="assets/js/posts-data.js"></script>
+<script src="assets/js/site.js" data-site-base="" defer></script>
+<script src="assets/js/promo.js" data-site-base="" defer></script>
+<script src="assets/js/posts.js" defer></script>
+</body>
+</html>

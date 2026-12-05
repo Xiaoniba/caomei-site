@@ -1,0 +1,99 @@
+/* =============================================================
+   promo.css · 广告位 / 咨询引导（独立模块）
+   -------------------------------------------------------------
+   这个文件只服务 assets/js/promo.js 渲染出来的 .promo 块。
+   不需要广告位时，三处一起删掉即可，页面其它样式不受影响：
+     1) <link rel="stylesheet" href="assets/css/promo.css">
+     2) <script src="assets/js/promo.js" data-site-base="..." defer></script>
+     3) 页面里的 <div data-promo></div>
+   文案、按钮、联系方式全在 site-config.js 的 promo 段。
+   ============================================================= */
+
+/* 页面里的挂载点。放在 .wrap 内时用它给上下留白；
+   放在 <section class="section"> 里则交给 section 自己的 padding。 */
+.promo-slot { margin: 16px 0 48px; }
+
+/* ---------- 卡片本体 ---------- */
+.cta {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 30px;
+  border-radius: 18px;
+  background: var(--surface);
+  border: 1px solid var(--primary-line);
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  overflow: hidden;
+}
+/* 右上角一圈淡淡的主色光晕，纯装饰 */
+.cta::after {
+  content: "";
+  position: absolute;
+  right: -70px; top: -70px;
+  width: 168px; height: 168px;
+  border-radius: 50%;
+  background: var(--primary-soft);
+  pointer-events: none;
+}
+.cta > * { position: relative; z-index: 1; }
+.cta h2 { font-size: clamp(18px, 1.9vw, 22px); }
+.cta p { margin-top: 6px; color: var(--text-soft); font-size: 14px; max-width: 48em; line-height: 1.7; }
+.cta-actions { display: flex; gap: 10px; flex-wrap: wrap; position: relative; z-index: 1; }
+
+/* ---------- 左侧文案 ---------- */
+.promo-main { min-width: 0; }
+
+.promo-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 24px;
+  padding: 0 10px;
+  margin-bottom: 8px;
+  border-radius: var(--r-pill);
+  background: var(--primary-soft);
+  color: var(--primary-strong);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: .02em;
+}
+.promo-badge::before {
+  content: "";
+  width: 5px; height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.promo-points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin-top: 10px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+.promo-points span { display: inline-flex; align-items: center; gap: 6px; }
+.promo-points svg { color: var(--accent); }
+
+/* 联系方式行：电话 / 邮箱 / 工作时间（第一版就是这样一行） */
+.promo-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 12px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+.promo-meta span { display: inline-flex; align-items: center; gap: 6px; }
+.promo-meta svg { color: var(--primary); opacity: .85; }
+.promo-meta a { color: var(--text-soft); }
+.promo-meta a:hover { color: var(--primary-strong); }
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 720px) {
+  .cta { grid-template-columns: 1fr; padding: 20px 18px; gap: 16px; }
+  .cta-actions .btn { flex: 1 1 auto; }
+  .promo-slot { margin: 4px 0 36px; }
+}
